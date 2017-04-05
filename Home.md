@@ -5,7 +5,7 @@
 The CHaMP/ISEMP bioenergetics code is freely available upon request.  For access, contact Matt Nahorniak of South Fork Research at:  matt@southforkresearch.org (541 740-5487).  For complete instructions, consult the file "BioE User Guide" word document.
 
 # Overview #
-The Wisconsin Bioenergetics model, as described in [1, 2], has been coded into R, a free open source programming language, for use within the ISEMP (Integrated Status and Monitoring Program) program.  This document is intended as a user’s guide for this R based Bioenergetics program.    
+The Wisconsin Bioenergetics model, as described in [1, 2], has been coded into R, a free open source programming language, for use within the ISEMP (Integrated Status and Monitoring Program) program.  
 
 The Bioenergetics model calculates fish growth by solving the energy balance equation:
 
